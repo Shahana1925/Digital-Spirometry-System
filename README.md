@@ -50,6 +50,3 @@ Prototype development and testing.
 
 This is an educational biomedical engineering prototype and is not a certified medical device. Measurements are not intended for clinical diagnosis.
 
-## Author
-
-Shahana K
